@@ -1,0 +1,11 @@
+shopping_list = {
+    "Biedronka": ["mleko", "chleb", "maslo"],
+    "Lidl": ["jablka", "jogurt"],
+    "Rossmann": ["szampon", "mydlo", "pasta do zebow"]
+}
+
+for sklep, produkty in shopping_list.items():
+    print("Ide do " + sklep.upper() + " i kupuje tam " + ", ".join([p.upper() for p in produkty]))
+
+total = sum(len(produkty) for produkty in shopping_list.values())
+print("W sumie kupuje " + str(total) + " produktow.")
