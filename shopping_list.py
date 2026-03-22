@@ -1,3 +1,4 @@
+# Lista zakupow w roznych sklepach
 shopping_list = {
     "Biedronka": ["mleko", "chleb", "maslo"],
     "Lidl": ["jablka", "jogurt"],
