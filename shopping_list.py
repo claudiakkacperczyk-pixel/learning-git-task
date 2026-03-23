@@ -20,3 +20,4 @@ for shop, items in shopping_dict.items():
 total_items = sum(len(items) for items in shopping_dict.values())
 print(f"W sumie kupuję {total_items} produktów.")
 
+print("Pozdrowienia dla Mentora!")
