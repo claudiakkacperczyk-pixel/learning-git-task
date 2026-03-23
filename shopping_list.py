@@ -12,3 +12,7 @@ total = sum(len(produkty) for produkty in shopping_list.values())
 print("W sumie kupuje " + str(total) + " produktow.")
 shopping_dict["lidl"] = ["ser", "szynka", "jabłka"]
 shopping_dict["kaufland"] = ["makaron", "pomidor", "oliwa"]
+
+for shop, items in shopping_dict.items():
+    print(f"Idę do {shop.upper()} i kupuję tam {[item.upper() for item in items]}")
+
